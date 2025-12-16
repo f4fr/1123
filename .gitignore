@@ -1,0 +1,16 @@
+# ßþÿ~/
+*.eim
+# Python ×
+__pycache__/
+*.pyc
+*.pyo
+# 
+venv/
+env/
+# nWÿÿ
+test_images/*.jpg
+# þ
+.DS_Store
+Thumbs.db
+# oþ
+*.log
